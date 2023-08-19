@@ -1,0 +1,10 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/src/Lib/PowerCache/obj
+/src/Tests/PowerCache-Tests/bin/Debug/net6.0
+/src/Tests/PowerCache-Tests/obj
+/src/Windows/PowerCache-Win/.vs
+/src/Windows/PowerCache-Win/obj
