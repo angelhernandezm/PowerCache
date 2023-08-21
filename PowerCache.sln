@@ -3,11 +3,13 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.7.34009.444
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PowerCache-Lib", "src\Lib\PowerCache\PowerCache-Lib.csproj", "{52202DCA-3D23-42A3-A8ED-DA331BE6635F}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PowerCache-LibForNet", "src\Lib\PowerCache\PowerCache-LibForNet.csproj", "{52202DCA-3D23-42A3-A8ED-DA331BE6635F}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PowerCache-Tests", "src\Tests\PowerCache-Tests\PowerCache-Tests.csproj", "{EC099169-F1EC-4D46-A251-E93763BDB63B}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PowerCache-Win", "src\Windows\PowerCache-Win\PowerCache-Win.csproj", "{0BBCDF81-E0ED-40F7-BDBA-74F9BBF37C4B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PowerCache-WinForm", "src\WinForm\PowerCache-WinForm\PowerCache-WinForm.csproj", "{30949797-D513-4A65-8F44-AE8599E432DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PowerCache-LibNetFramework", "src\LibNetFramework\PowerCache-LibNetFramework\PowerCache-LibNetFramework.csproj", "{86D0AFDE-D4C5-4E34-9C2F-1D6572309F01}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -23,10 +25,14 @@ Global
 		{EC099169-F1EC-4D46-A251-E93763BDB63B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EC099169-F1EC-4D46-A251-E93763BDB63B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EC099169-F1EC-4D46-A251-E93763BDB63B}.Release|Any CPU.Build.0 = Release|Any CPU
-		{0BBCDF81-E0ED-40F7-BDBA-74F9BBF37C4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{0BBCDF81-E0ED-40F7-BDBA-74F9BBF37C4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{0BBCDF81-E0ED-40F7-BDBA-74F9BBF37C4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{0BBCDF81-E0ED-40F7-BDBA-74F9BBF37C4B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30949797-D513-4A65-8F44-AE8599E432DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30949797-D513-4A65-8F44-AE8599E432DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30949797-D513-4A65-8F44-AE8599E432DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30949797-D513-4A65-8F44-AE8599E432DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86D0AFDE-D4C5-4E34-9C2F-1D6572309F01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86D0AFDE-D4C5-4E34-9C2F-1D6572309F01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86D0AFDE-D4C5-4E34-9C2F-1D6572309F01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86D0AFDE-D4C5-4E34-9C2F-1D6572309F01}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
