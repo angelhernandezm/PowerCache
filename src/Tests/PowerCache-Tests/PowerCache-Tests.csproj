@@ -17,7 +17,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\Lib\PowerCache\PowerCache-Lib.csproj" />
+    <ProjectReference Include="..\..\Lib\PowerCache\PowerCache-LibForNet.csproj" />
   </ItemGroup>
 
 </Project>
