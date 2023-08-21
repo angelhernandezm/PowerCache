@@ -8,3 +8,8 @@
 /src/Tests/PowerCache-Tests/obj
 /src/Windows/PowerCache-Win/.vs
 /src/Windows/PowerCache-Win/obj
+/packages
+/src/Lib/PowerCache/bin/Debug/net6.0
+/src/LibNetFramework/PowerCache-LibNetFramework/obj/Debug
+/src/WinForm/PowerCache-WinForm/bin/Debug
+/src/WinForm/PowerCache-WinForm/obj/Debug
