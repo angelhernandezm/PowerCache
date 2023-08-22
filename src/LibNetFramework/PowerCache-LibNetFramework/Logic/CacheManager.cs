@@ -1,10 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.IO.MemoryMappedFiles;
 using System.Linq;
 using System.Runtime.InteropServices;
 using PowerCache.Abstractions;
 using PowerCache.Common;
+using System.Diagnostics;
 
 namespace PowerCache.Logic {
 	/// <summary>
@@ -72,9 +74,14 @@ namespace PowerCache.Logic {
 				byte[]? retval = null;
 
 				if (Cache.ContainsKey(name)) {
+					var sw = new Stopwatch();
+					sw.Start();
 					var (mmf, accessor, read) = Cache[name];
 					retval = new byte[read];
 					accessor.ReadArray(0, retval, 0, read);
+					sw.Stop();
+					var executionTime = string.Format("{0:00}:{1:00}:{2:00}.{3:00}", sw.Elapsed.Hours, sw.Elapsed.Minutes, sw.Elapsed.Seconds, sw.Elapsed.Milliseconds / 10);
+					Debug.WriteLine($"CACHED ===> Retrieving from {name} cache took {executionTime}");
 				}
 
 				return retval;

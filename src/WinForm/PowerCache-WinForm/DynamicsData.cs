@@ -1,17 +1,16 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using Microsoft.Xrm.Sdk.Query;
+﻿using Microsoft.Xrm.Sdk.Query;
 using Microsoft.Xrm.Tooling.Connector;
 using Newtonsoft.Json;
+using System.Diagnostics;
+using System.Text;
 
 namespace PowerCache_Win {
 	internal class DynamicsData {
 #nullable enable
 		public static byte[] GetAllActivities() {
 			byte[]? retval = null;
+			var sw = new Stopwatch();
+			sw.Start();
 			using var client = new CrmServiceClient("AuthType=Office365;Url=https://angelrnd.crm.dynamics.com;Username=me@angelhernandezm.com");
 
 			var query = @"<fetch version='1.0'   output-format='xml-platform'   mapping='logical'  >
@@ -48,6 +47,9 @@ namespace PowerCache_Win {
 			var results = client.RetrieveMultiple(fetchquery);
 			var json = JsonConvert.SerializeObject(results);
 			retval = Encoding.UTF8.GetBytes(json);
+			sw.Stop();
+			var executionTime = string.Format("{0:00}:{1:00}:{2:00}.{3:00}", sw.Elapsed.Hours, sw.Elapsed.Minutes, sw.Elapsed.Seconds, sw.Elapsed.Milliseconds / 10);
+			Debug.WriteLine($"NON-CACHED ===> DynamicsData.GetAllActivities() took {executionTime}");
 
 			return retval;
 
